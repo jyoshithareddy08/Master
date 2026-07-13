@@ -1,8 +1,2 @@
-spamming
-Joanna
-indhu
-jyo
-harinee
-hamss
-eniya
-amoha<3
+hello
+devops lab-1
